@@ -1,0 +1,1 @@
+<p id="initial">Designed and Developed by <span>STALP</span>.</p>
